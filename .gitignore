@@ -1,2 +1,3 @@
 # This is the folder/ file won't be published on Git.
 .streamlit/secrets.toml
+sample_data.csv
